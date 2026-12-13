@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acompanhamento Descomplica — 30 dias de suporte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --verde: #1f5a3d;
+    --verde-escuro: #174631;
+    --menta: #e8f3ec;
+    --texto: #17261e;
+    --suave: #4a5b52;
+    --linha: #cfe0d5;
+    --destaque: #fff4cc;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 112.5%; } /* letras maiores para leitura fácil */
+  body {
+    margin: 0;
+    font-family: "Atkinson Hyperlegible", Verdana, Arial, sans-serif;
+    color: var(--texto);
+    background: #fff;
+    line-height: 1.6;
+  }
+  .aprovado {
+    background: var(--verde);
+    color: #fff;
+    text-align: center;
+    padding: 14px 20px;
+    font-weight: 700;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 36px 22px 56px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 14px; }
+  h2 { font-size: 1.35rem; margin: 40px 0 14px; }
+  p { margin: 0 0 14px; }
+  .intro { font-size: 1.12rem; color: var(--suave); }
+
+  .lista { list-style: none; padding: 0; margin: 0; }
+  .lista li {
+    display: flex; gap: 14px; align-items: flex-start;
+    padding: 16px 0; border-bottom: 1px solid var(--linha);
+  }
+  .lista li:last-child { border-bottom: 0; }
+  .check {
+    flex: 0 0 30px; height: 30px; border-radius: 50%;
+    background: var(--verde); color: #fff;
+    display: grid; place-items: center; font-weight: 700; margin-top: 2px;
+  }
+
+  .oferta {
+    margin-top: 40px; padding: 28px 22px; text-align: center;
+    background: var(--menta); border: 2px solid var(--verde); border-radius: 18px;
+  }
+  .de { color: var(--suave); margin: 0; }
+  .preco { font-size: 3rem; font-weight: 700; color: var(--verde-escuro); line-height: 1.1; margin: 4px 0 4px; }
+  .preco-nota { margin: 0 0 22px; color: var(--suave); }
+
+  .botao {
+    display: block; width: 100%;
+    background: var(--verde); color: #fff; text-decoration: none; text-align: center;
+    font: inherit; font-weight: 700; font-size: 1.15rem;
+    padding: 18px 16px; border-radius: 14px;
+  }
+  .botao:hover { background: var(--verde-escuro); }
+  .botao:focus-visible, .recusar:focus-visible { outline: 4px solid #f2b705; outline-offset: 3px; }
+
+  .recusar {
+    display: block; text-align: center; margin-top: 26px;
+    color: var(--suave); font-size: 1rem;
+  }
+
+  .limites { background: var(--destaque); border-radius: 14px; padding: 18px 20px; }
+  .limites h2 { margin: 0 0 8px; font-size: 1.15rem; }
+  .limites p { margin: 0; }
+  footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 0 22px 36px; }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 1.7rem; }
+    .preco { font-size: 2.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="aprovado">✔ Pagamento aprovado! Seu acesso ao curso está sendo liberado.</div>
+
+<main>
+  <h1>Não precisa aprender tudo sozinho!</h1>
+  <p class="intro">Durante 30 dias, você poderá contar com nosso suporte para tirar dúvidas e receber ajuda durante o seu aprendizado.</p>
+
+  <h2>O que você recebe no Acompanhamento Descomplica</h2>
+  <ul class="lista">
+    <li><span class="check" aria-hidden="true">✓</span><div><strong>30 dias de suporte pelo WhatsApp.</strong> É só mandar uma mensagem quando precisar.</div></li>
+    <li><span class="check" aria-hidden="true">✓</span><div><strong>Dúvidas sobre as aulas esclarecidas.</strong> Não entendeu um passo? A gente explica de outro jeito.</div></li>
+    <li><span class="check" aria-hidden="true">✓</span><div><strong>Orientação para configurar o celular.</strong> Ajuda para ajustar o que o curso ensina.</div></li>
+    <li><span class="check" aria-hidden="true">✓</span><div><strong>Ajuda quando surgir uma dificuldade.</strong> Você não fica travado no meio do caminho.</div></li>
+  </ul>
+
+  <section class="oferta" aria-label="Oferta">
+    <p class="de">Acompanhamento Descomplica · 30 dias</p>
+    <p class="preco">R$ 19,90</p>
+    <p class="preco-nota">Pagamento único. Sem mensalidade.</p>
+    <!-- TROQUE O LINK ABAIXO pelo link de checkout do upsell na Zuptos -->
+    <a class="botao" href="COLE_AQUI_O_LINK_DO_CHECKOUT_DO_UPSELL">SIM, QUERO O SUPORTE</a>
+  </section>
+
+  <h2>Como funciona o atendimento</h2>
+  <div class="limites">
+    <p>O suporte é para dúvidas relacionadas ao curso Descomplica Celular e à configuração do seu celular. O atendimento é feito por mensagem no WhatsApp, em dias úteis, e vale por 30 dias a partir da compra.</p>
+  </div>
+
+  <!-- TROQUE O LINK ABAIXO pelo link da sua área de aulas -->
+  <a class="recusar" href="COLE_AQUI_O_LINK_DA_AREA_DE_AULAS">Não, obrigado. Quero ir direto para as minhas aulas.</a>
+</main>
+
+<footer>Descomplica Celular · Seu acesso ao curso já está garantido, com ou sem o suporte.</footer>
+
+</body>
+</html>
